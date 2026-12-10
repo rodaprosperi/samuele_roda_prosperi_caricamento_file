@@ -15,7 +15,8 @@ dependencies = [
     "markitdown[all] (>=0.1.10,<0.2.0)",
     "opentelemetry-sdk (<1.39)",
     "grpcio (==1.68.1)",
-    "pandas (==2.2.3)"
+    "pandas (==2.2.3)",
+    "python-dotenv (>=1.2.4,<2.0.0)"
 ]
 
 
